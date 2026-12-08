@@ -5,6 +5,7 @@ import {
   getTimeZone,
   initTokenRefreshLoop,
   setupErrorHandling,
+  setupSentry,
   setupTheme,
   signalReady,
 } from '@screenly/edge-apps'
@@ -19,6 +20,7 @@ import {
 import type { DashboardContext } from './dashboard'
 
 document.addEventListener('DOMContentLoaded', async () => {
+  setupSentry('shopify-dashboard-app')
   setupErrorHandling()
   setupTheme()
 
